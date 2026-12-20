@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="BasicGravtech"]/baseCost</xpath>
+    <value>
+      <baseCost>1500</baseCost>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="StandardGravtech"]/baseCost</xpath>
+    <value>
+      <baseCost>2500</baseCost>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="AdvancedGravtech"]/baseCost</xpath>
+    <value>
+      <baseCost>3800</baseCost>
+    </value>
+  </Operation>
+</Patch>

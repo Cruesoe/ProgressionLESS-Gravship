@@ -8,4 +8,14 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/FactionDef[defName="Ferny_GravshipSpacers"]/startingResearchTags</xpath>
+        <value>
+            <startingResearchTags>
+                <li>ClassicStart</li>
+                <li>FernySpacerStart</li>
+            </startingResearchTags>
+        </value>
+    </Operation>
+
 </Patch>

@@ -4,7 +4,7 @@
 
 [h2]Features[/h2]
 [list]
-[*]Keeps the grav engine from falling until your colony reaches the Spacer era.
+[*]Keeps the grav engine from falling until your colony reaches the Spacer era. Your colony's era only rises with a mod that advances it; without one, a colony that starts below Spacer never gets the grav engine.
 [*]Holds back the gravship quest line until then.
 [*]Sets the gravtech research projects to Spacer tech level.
 [/list]
