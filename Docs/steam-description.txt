@@ -4,16 +4,18 @@
 
 [h2]Features[/h2]
 [list]
-[*]Keeps the grav engine from falling until your colony reaches the Spacer era.
+[*]Keeps the grav engine from falling until your colony reaches the Spacer era. Your colony's era only rises with a mod that advances it; without one, a colony that starts below Spacer never gets the grav engine.
 [*]Holds back the gravship quest line until then.
 [*]Sets the gravtech research projects to Spacer tech level.
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Recent versions of Progression: Gravship add up to [b]20 extra research projects[/b] alongside Vanilla Gravship Expanded, and rename and rearrange the gravtech tree. This fork removes all of them:
+Recent versions of Progression: Gravship add up to [b]55 extra research projects[/b], and rename and rearrange the gravtech tree. This fork removes all of them:
 [list]
-[*][b]12 projects[/b] are removed with Vanilla Gravship Expanded alone.
-[*][b]Up to 8 more[/b] are removed with Chapter 2, Gravship Storage, Vehicle Map Framework or Dubs Bad Hygiene.
+[*][b]24 projects[/b] are removed with Vanilla Gravship Expanded alone.
+[*][b]Up to 17 more[/b] are removed with Chapter 2 and Salvage Gravlock.
+[*][b]7 more[/b] are removed with Gravship Storage, Vehicle Map Framework or Dubs Bad Hygiene.
+[*][b]7 more[/b] are removed with ReBuild Doors and Corners, Odyssey Additions, Gravship Captain Set or Gravship Fleet, even without Vanilla Gravship Expanded.
 [*]Vanilla Gravship Expanded's research tree stays exactly as that mod made it.
 [/list]
 
